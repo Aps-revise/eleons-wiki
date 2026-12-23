@@ -2,66 +2,52 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#087bd4">
-<meta name="description" content="Eleons Wiki — encyclopédie communautaire du monde d'Eleons.">
+<meta name="theme-color" content="#062a78"><meta name="description" content="Eleons Wiki — l'encyclopédie communautaire du jeu Eleons sur Roblox.">
 <title>Eleons Wiki — Encyclopédie</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900;1000&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/styles.css?v=home-eleons-01">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@700;800;900;1000&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/styles.css?v=reference-home-02">
 </head>
 <body>
-<div class="top-ribbon"><span class="live-dot"></span><span data-i18n="ribbon">WIKI COMMUNAUTAIRE • EN CONSTRUCTION</span><a href="#contribute" data-i18n="ribbonLink">Participer au wiki ↗</a></div>
-<header class="masthead">
- <a class="logo" href="#" aria-label="Eleons Wiki accueil"><span class="logo-star">✦</span><span class="logo-word">ELEONS<small>WIKI</small></span></a>
- <div class="mascot-row" aria-hidden="true"><span class="mascot mascot-leaf">✿</span><span class="mascot mascot-water">◉</span><span class="mascot mascot-fire">✦</span></div>
- <div class="mast-actions"><button id="languageToggle" class="lang-btn">FR⌄</button><a class="discord-btn" href="https://discord.gg/eleons" target="_blank" rel="noreferrer">DISCORD ↗</a><button id="menuToggle" class="mobile-menu" aria-label="Ouvrir le menu">☰</button></div>
+<header class="top-header">
+ <a class="brand" href="#" aria-label="Eleons Wiki"><span class="brand-star">★</span><span class="brand-name">ELEONS<small>WIKI</small></span></a>
+ <div class="header-mascots" aria-hidden="true"><span class="mascot-leaf">🌿</span><span class="mascot-blue">🐻</span><span class="mascot-fire">🦊</span></div>
+ <button class="language-switch" id="languageToggle" aria-label="Changer de langue">🌐 FR⌄</button>
 </header>
 <nav class="main-nav" aria-label="Navigation principale">
- <a class="nav-pill active" href="#home"><span>⌂</span><b data-i18n="navHome">ACCUEIL</b></a>
- <a class="nav-pill" href="pages/creatures/index.html"><span>✧</span><b data-i18n="navDex">ÉLÉON-PÉDIA</b></a>
- <a class="nav-pill" href="pages/items/index.html"><span>▣</span><b data-i18n="navItems">OBJETS</b></a>
- <a class="nav-pill" href="pages/locations/index.html"><span>⌖</span><b data-i18n="navZones">ZONES</b></a>
- <a class="nav-pill" href="pages/guides/index.html"><span>▤</span><b data-i18n="navGuides">GUIDES</b></a>
- <a class="nav-pill" href="pages/progression/index.html"><span>!</span><b data-i18n="navQuests">QUÊTES</b></a>
- <a class="nav-pill" href="pages/updates/index.html"><span>▦</span><b data-i18n="navNews">ACTUALITÉS</b></a>
+ <a class="nav-button selected" href="#"><span class="nav-icon">⌂</span><b data-i18n="navHome">ACCUEIL</b></a>
+ <a class="nav-button" href="pages/creatures/index.html"><span class="nav-icon">✧</span><b data-i18n="navDex">ÉLÉON-PÉDIA</b></a>
+ <a class="nav-button" href="pages/items/index.html"><span class="nav-icon">▣</span><b data-i18n="navItems">OBJETS</b></a>
+ <a class="nav-button" href="pages/locations/index.html"><span class="nav-icon">⌖</span><b data-i18n="navZones">ZONES</b></a>
+ <a class="nav-button" href="pages/guides/index.html"><span class="nav-icon">▤</span><b data-i18n="navGuides">GUIDES</b></a>
+ <a class="nav-button" href="pages/progression/index.html"><span class="nav-icon">!</span><b data-i18n="navQuests">QUÊTES</b></a>
+ <a class="nav-button" href="pages/updates/index.html"><span class="nav-icon">▦</span><b data-i18n="navNews">MISES À JOUR</b></a>
 </nav>
-<main id="home">
-<section class="hero-panel">
- <div class="hero-copy">
-  <div class="section-tag"><i></i><span data-i18n="heroTag">TON GUIDE OFFICIEL NON OFFICIEL D'ELEONS</span></div>
-  <h1 data-i18n="heroTitle">EXPLORE LE MONDE<br><em>D'ELEONS !</em></h1>
-  <p data-i18n="heroText">Retrouve toutes les informations sur les Éléons, les objets, les zones, les quêtes et les secrets du jeu.</p>
-  <form class="search-bar" id="searchForm"><span class="search-glass">⌕</span><input id="globalSearch" type="search" autocomplete="off" placeholder="Rechercher un Éléon, un objet, une zone..." data-i18n-placeholder="searchPlaceholder" aria-label="Rechercher dans le wiki"><button type="submit" data-i18n="searchButton">RECHERCHER</button><div class="search-results" id="searchResults"></div></form>
-  <div class="hero-note"><span class="tiny-check">✓</span><span data-i18n="heroNote">Encyclopédie communautaire • Informations à vérifier en jeu</span></div>
+<main class="page-layout">
+ <div class="main-column">
+  <section class="hero-banner">
+   <div class="hero-scenery"><div class="scene-mountain"></div><div class="scene-waterfall"></div><div class="scene-temple"><span>✧</span></div><div class="scene-bush bush-one"></div><div class="scene-bush bush-two"></div></div>
+   <div class="hero-copy"><div class="ribbon-label" data-i18n="community">WIKI COMMUNAUTAIRE</div><div class="hero-logo">ELEONS<br><span>WIKI</span><i>★</i></div><p data-i18n="heroLine">L'encyclopédie complète du jeu Eleons</p></div>
+   <div class="hero-creature" aria-hidden="true"><div class="hero-ear ear-left"></div><div class="hero-ear ear-right"></div><div class="hero-face"><i class="eye left"></i><i class="eye right"></i><i class="nose"></i><i class="mouth"></i></div></div>
+  </section>
+  <form class="search-row" id="searchForm" role="search"><div class="search-input-wrap"><span>⌕</span><input id="globalSearch" type="search" autocomplete="off" placeholder="Rechercher un Éléon, objet, zone..." data-i18n-placeholder="searchPlaceholder" aria-label="Rechercher dans le wiki"><div class="search-results" id="searchResults"></div></div><button type="submit" class="search-button" data-i18n="searchButton">RECHERCHER</button></form>
+  <section class="category-tiles">
+   <a class="category-tile tile-dex" href="pages/creatures/index.html"><span class="tile-icon">✿</span><b data-i18n="cardDex">ÉLÉON-PÉDIA</b><small>139 Éléons</small></a>
+   <a class="category-tile tile-items" href="pages/items/index.html"><span class="tile-icon">🎒</span><b data-i18n="cardItems">OBJETS</b><small data-i18n="tileItemsText">Plates, potions, etc.</small></a>
+   <a class="category-tile tile-zones" href="pages/locations/index.html"><span class="tile-icon">🗺️</span><b data-i18n="cardZones">ZONES</b><small data-i18n="tileZonesText">Régions et lieux</small></a>
+   <a class="category-tile tile-guides" href="pages/guides/index.html"><span class="tile-icon">📖</span><b data-i18n="cardGuides">GUIDES</b><small data-i18n="tileGuidesText">Astuces et progression</small></a>
+  </section>
  </div>
- <div class="hero-creature" aria-label="Illustration décorative">
-  <div class="sparkle s1">✦</div><div class="sparkle s2">✧</div><div class="creature-orbit orbit-a"></div><div class="creature-orbit orbit-b"></div>
-  <div class="pet-stage"><div class="pet-ear left"></div><div class="pet-ear right"></div><div class="pet-body"><div class="pet-eye eye-left"></div><div class="pet-eye eye-right"></div><div class="pet-muzzle"><span></span></div><div class="pet-belly"></div></div><div class="pet-foot foot-left"></div><div class="pet-foot foot-right"></div></div>
-  <div class="creature-caption"><b>CASCUB</b><span>TYPE EAU • N°001</span></div>
-  <div class="hero-sticker">BIENVENUE<br><strong>DRESSEUR !</strong></div>
- </div>
-</section>
-<section class="quick-stats" aria-label="Statistiques du wiki">
- <div><strong>139</strong><span data-i18n="statDex">ENTRÉES ÉLÉON-PÉDIA</span></div><div><strong>09</strong><span data-i18n="statSections">RUBRIQUES</span></div><div><strong>FR / EN</strong><span data-i18n="statLang">LANGUES</span></div><div><strong class="status-open">OUVERT</strong><span data-i18n="statStatus">PROJET COMMUNAUTAIRE</span></div>
-</section>
-<section class="home-section" id="explore">
- <div class="section-heading"><div><div class="section-tag"><i></i><span data-i18n="browseTag">PARCOURIR L'UNIVERS</span></div><h2 data-i18n="browseTitle">QUE VEUX-TU DÉCOUVRIR ?</h2><p data-i18n="browseText">Choisis une rubrique pour commencer ton exploration.</p></div><span class="heading-burst">✦</span></div>
- <div class="home-categories">
-  <a class="home-card card-dex" href="pages/creatures/index.html"><span class="card-symbol">✧</span><span class="card-copy"><b data-i18n="cardDex">ÉLÉON-PÉDIA</b><small data-i18n="cardDexText">Découvre les créatures et leurs évolutions.</small><em data-i18n="cardOpen">OUVRIR ↗</em></span><span class="card-number">01</span></a>
-  <a class="home-card card-items" href="pages/items/index.html"><span class="card-symbol">▣</span><span class="card-copy"><b data-i18n="cardItems">OBJETS</b><small data-i18n="cardItemsText">Plates, potions, matériaux et équipements.</small><em data-i18n="cardOpen">OUVRIR ↗</em></span><span class="card-number">02</span></a>
-  <a class="home-card card-zones" href="pages/locations/index.html"><span class="card-symbol">⌖</span><span class="card-copy"><b data-i18n="cardZones">ZONES</b><small data-i18n="cardZonesText">Explore les régions et les lieux importants.</small><em data-i18n="cardOpen">OUVRIR ↗</em></span><span class="card-number">03</span></a>
-  <a class="home-card card-guides" href="pages/guides/index.html"><span class="card-symbol">▤</span><span class="card-copy"><b data-i18n="cardGuides">GUIDES</b><small data-i18n="cardGuidesText">Conseils, astuces et solutions.</small><em data-i18n="cardOpen">OUVRIR ↗</em></span><span class="card-number">04</span></a>
-  <a class="home-card card-quests" href="pages/progression/index.html"><span class="card-symbol">!</span><span class="card-copy"><b data-i18n="cardQuests">QUÊTES</b><small data-i18n="cardQuestsText">Histoire principale et progression.</small><em data-i18n="cardOpen">OUVRIR ↗</em></span><span class="card-number">05</span></a>
-  <a class="home-card card-news" href="pages/updates/index.html"><span class="card-symbol">▦</span><span class="card-copy"><b data-i18n="cardNews">ACTUALITÉS</b><small data-i18n="cardNewsText">Événements et notes de mise à jour.</small><em data-i18n="cardOpen">OUVRIR ↗</em></span><span class="card-number">06</span></a>
- </div>
-</section>
-<section class="spotlight">
- <div class="spotlight-copy"><div class="section-tag"><i></i><span data-i18n="spotTag">À LA UNE</span></div><h2 data-i18n="spotTitle">PRÊT À PARTIR<br><em>À L'AVENTURE ?</em></h2><p data-i18n="spotText">Commence par découvrir les bases du jeu : capture, combats, types élémentaires et évolution de tes Éléons.</p><a class="yellow-button" href="pages/guides/index.html" data-i18n="spotButton">DÉCOUVRIR LES GUIDES <span>➜</span></a></div>
- <div class="spotlight-art"><div class="guide-emblem">★<small>GUIDE<br>DU DRESSEUR</small></div><span class="spot-star">✦</span><span class="spot-star two">✧</span></div>
-</section>
-<section class="news-panel" id="updates"><div class="section-heading"><div><div class="section-tag"><i></i><span data-i18n="newsTag">DERNIÈRES NOUVEAUTÉS</span></div><h2 data-i18n="newsTitle">ACTUALITÉS DU WIKI</h2></div><a class="more-link" href="pages/updates/index.html" data-i18n="moreNews">TOUTES LES ACTUALITÉS ↗</a></div><div class="news-empty"><span class="news-icon">✦</span><div><b data-i18n="newsEmptyTitle">LE WIKI PREND VIE !</b><p data-i18n="newsEmptyText">Les articles vérifiés et les dernières découvertes seront affichés ici.</p></div><span class="news-badge">COMING SOON</span></div></section>
-<section class="contribute-panel" id="contribute"><div><div class="section-tag"><i></i><span data-i18n="communityTag">LA COMMUNAUTÉ FAIT LE WIKI</span></div><h2 data-i18n="communityTitle">UNE INFO À PARTAGER ?</h2><p data-i18n="communityText">Aide-nous à construire une encyclopédie fiable pour tous les joueurs d'Eleons.</p></div><a class="yellow-button" href="https://github.com/Aps-revise/eleons-wiki/issues" target="_blank" rel="noreferrer" data-i18n="communityButton">CONTRIBUER <span>➜</span></a></section>
+ <aside class="side-column">
+  <section class="side-panel news-panel"><h2><span>📢</span><b data-i18n="newsTitle">ACTUALITÉS</b></h2><a class="news-card" href="pages/updates/index.html"><div class="news-art"><span class="event-badge" data-i18n="eventBadge">ÉVÉNEMENT</span><strong>Fallen Petal</strong><small data-i18n="eventSub">Découvrir l'événement</small><span class="petal-art">✿</span></div></a><div class="news-dots"><i class="active"></i><i></i><i></i></div><a class="side-more" href="pages/updates/index.html" data-i18n="allNews">Toutes les actualités ↗</a></section>
+  <section class="side-panel links-panel"><h2><span>🔗</span><b data-i18n="linksTitle">LIENS UTILES</b></h2>
+   <a class="useful-link" href="https://www.roblox.com/search/experiences?keyword=Eleons" target="_blank" rel="noreferrer"><span class="link-icon roblox">▣</span><b data-i18n="playLink">Jouer à Eleons</b><span class="external">↗</span></a>
+   <a class="useful-link" href="https://github.com/Aps-revise/eleons-wiki" target="_blank" rel="noreferrer"><span class="link-icon discord">⌘</span><b data-i18n="wikiLink">Dépôt du wiki</b><span class="external">↗</span></a>
+   <a class="useful-link" href="https://www.youtube.com/results?search_query=Eleons+Roblox" target="_blank" rel="noreferrer"><span class="link-icon youtube">▶</span><b data-i18n="youtubeLink">Vidéos Eleons</b><span class="external">↗</span></a>
+   <a class="useful-link" href="https://github.com/Aps-revise/eleons-wiki/issues" target="_blank" rel="noreferrer"><span class="link-icon forum">☰</span><b data-i18n="forumLink">Proposer une correction</b><span class="external">↗</span></a>
+  </section>
+ </aside>
 </main>
-<footer class="site-footer"><a class="footer-logo" href="#">ELEONS <b>WIKI</b></a><span data-i18n="footerNote">Projet communautaire indépendant, non affilié aux développeurs d'Eleons.</span><span>© <span id="year"></span> ELEONS WIKI</span></footer>
-<script src="assets/js/app.js?v=home-eleons-01"></script>
+<footer class="site-footer"><span>ELEONS WIKI</span><span data-i18n="footerNote">Projet communautaire indépendant, non affilié aux développeurs du jeu.</span><span>© <span id="year"></span></span></footer>
+<script src="assets/js/app.js?v=reference-home-02"></script>
 </body></html>
