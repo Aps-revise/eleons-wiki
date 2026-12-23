@@ -11,7 +11,7 @@
 <body>
 <header class="top-header">
  <a class="brand" href="#" aria-label="Eleons Wiki"><span class="brand-star">★</span><span class="brand-name">ELEONS<small>WIKI</small></span></a>
- <div class="header-mascots" aria-hidden="true"><span class="mascot-leaf">🌿</span><span class="mascot-blue">🐻</span><span class="mascot-fire">🦊</span></div>
+ <div class="header-mascots" aria-hidden="true"><img src="https://eleons.wiki/img/eleons/vinuki.webp" alt=""><img src="https://eleons.wiki/img/eleons/cascub.webp" alt=""><img src="https://eleons.wiki/img/eleons/scoraptor.webp" alt=""></div>
  <button class="language-switch" id="languageToggle" aria-label="Changer de langue">🌐 FR⌄</button>
 </header>
 <nav class="main-nav" aria-label="Navigation principale">
@@ -26,13 +26,13 @@
 <main class="page-layout">
  <div class="main-column">
   <section class="hero-banner">
-   <div class="hero-scenery"><div class="scene-mountain"></div><div class="scene-waterfall"></div><div class="scene-temple"><span>✧</span></div><div class="scene-bush bush-one"></div><div class="scene-bush bush-two"></div></div>
+   <img class="hero-scenery" src="https://eleons.wiki/img/shots/box.webp" alt="Capture de l’interface d’Eleons">
    <div class="hero-copy"><div class="ribbon-label" data-i18n="community">WIKI COMMUNAUTAIRE</div><div class="hero-logo">ELEONS<br><span>WIKI</span><i>★</i></div><p data-i18n="heroLine">L'encyclopédie complète du jeu Eleons</p></div>
-   <div class="hero-creature" aria-hidden="true"><div class="hero-ear ear-left"></div><div class="hero-ear ear-right"></div><div class="hero-face"><i class="eye left"></i><i class="eye right"></i><i class="nose"></i><i class="mouth"></i></div></div>
+   <img class="hero-creature" src="https://eleons.wiki/img/eleons/cascub.webp" alt="Cascub, Éléon de type Eau">
   </section>
   <form class="search-row" id="searchForm" role="search"><div class="search-input-wrap"><span>⌕</span><input id="globalSearch" type="search" autocomplete="off" placeholder="Rechercher un Éléon, objet, zone..." data-i18n-placeholder="searchPlaceholder" aria-label="Rechercher dans le wiki"><div class="search-results" id="searchResults"></div></div><button type="submit" class="search-button" data-i18n="searchButton">RECHERCHER</button></form>
   <section class="category-tiles">
-   <a class="category-tile tile-dex" href="pages/creatures/index.html"><span class="tile-icon">✿</span><b data-i18n="cardDex">ÉLÉON-PÉDIA</b><small>139 Éléons</small></a>
+   <a class="category-tile tile-dex" href="pages/creatures/index.html"><img class="tile-icon" src="https://eleons.wiki/img/eleons/cascub.webp" alt=""><b data-i18n="cardDex">ÉLÉON-PÉDIA</b><small>139 Éléons</small></a>
    <a class="category-tile tile-items" href="pages/items/index.html"><span class="tile-icon">🎒</span><b data-i18n="cardItems">OBJETS</b><small data-i18n="tileItemsText">Plates, potions, etc.</small></a>
    <a class="category-tile tile-zones" href="pages/locations/index.html"><span class="tile-icon">🗺️</span><b data-i18n="cardZones">ZONES</b><small data-i18n="tileZonesText">Régions et lieux</small></a>
    <a class="category-tile tile-guides" href="pages/guides/index.html"><span class="tile-icon">📖</span><b data-i18n="cardGuides">GUIDES</b><small data-i18n="tileGuidesText">Astuces et progression</small></a>
@@ -48,6 +48,6 @@
   </section>
  </aside>
 </main>
-<footer class="site-footer"><span>ELEONS WIKI</span><span data-i18n="footerNote">Projet communautaire indépendant, non affilié aux développeurs du jeu.</span><span>© <span id="year"></span></span></footer>
+<footer class="site-footer"><span>ELEONS WIKI</span><span class="asset-credit">Visuels des Éléons : <a href="https://eleons.wiki/eleons/" target="_blank" rel="noreferrer">Eleons Wiki</a></span><span data-i18n="footerNote">Projet communautaire indépendant, non affilié aux développeurs du jeu.</span><span>© <span id="year"></span></span></footer>
 <script src="assets/js/app.js?v=reference-home-02"></script>
 </body></html>
