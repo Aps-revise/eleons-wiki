@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111711">
+  <meta name="description" content="Eleons Wiki — a community encyclopedia for the world of Eleons.">
+  <title>Eleons Wiki — Community Encyclopedia</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="pulse"></span><span data-i18n="announcement">Community-built encyclopedia · Work in progress</span><a href="#contribute" data-i18n="contributeLink">Help build the wiki ↗</a></div>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Eleons Wiki home"><span class="brand-mark">E</span><span>ELEONS<span class="brand-light">WIKI</span><small>THE COMMUNITY ENCYCLOPEDIA</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a href="#explore" data-i18n="navExplore">Explore</a><a href="#guides" data-i18n="navGuides">Guides</a><a href="#updates" data-i18n="navUpdates">Updates</a>
+    </nav>
+    <div class="header-actions"><button class="language-switch" id="languageToggle" aria-label="Switch language">EN <span>⌄</span></button><a class="github-link" href="https://github.com/Aps-revise/eleons-wiki" target="_blank" rel="noreferrer">GitHub ↗</a><button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button></div>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div><div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="eyebrow">YOUR FIELD GUIDE TO ELEONS</span></div>
+        <h1 data-i18n="heroTitle">Discover the world.<br><em>Know every detail.</em></h1>
+        <p data-i18n="heroText">A community-driven encyclopedia for Eleons. Explore creatures, items, locations, mechanics and everything worth knowing.</p>
+        <form class="search-wrap" id="searchForm" role="search"><span class="search-icon">⌕</span><input id="globalSearch" type="search" autocomplete="off" placeholder="Search the wiki..." data-i18n-placeholder="searchPlaceholder" aria-label="Search the wiki"><kbd>ENTER ↵</kbd><div class="search-results" id="searchResults"></div></form>
+        <div class="hero-meta"><span><i class="status-dot"></i><span data-i18n="status">Wiki foundation online</span></span><span>·</span><span data-i18n="meta">Independent fan-made resource</span></div>
+      </div>
+      <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="art-core"><span>E</span></div><div class="art-label label-top">FIELD NOTES <b>001</b></div><div class="art-label label-bottom">ELEONS / WORLD INDEX</div><div class="spark spark-a">✳</div><div class="spark spark-b">✧</div></div>
+    </section>
+    <section class="stats-strip"><div><strong id="articleCount">0</strong><span data-i18n="statArticles">documented articles</span></div><div><strong>09</strong><span data-i18n="statSections">wiki sections</span></div><div><strong>EN / FR</strong><span data-i18n="statLanguages">available languages</span></div><div><strong>OPEN</strong><span data-i18n="statCommunity">community project</span></div></section>
+    <section class="section explore-section" id="explore">
+      <div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="browse">BROWSE THE DATABASE</span></div><h2 data-i18n="exploreTitle">Explore the wiki</h2><p data-i18n="exploreText">Find your way through the world of Eleons.</p></div><a class="text-link" href="#allCategories" data-i18n="allSections">All sections ↗</a></div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+    <section class="feature-band" id="guides"><div class="feature-copy"><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="startHere">START HERE</span></div><h2 data-i18n="guideTitle">New to the world<br>of Eleons?</h2><p data-i18n="guideText">The wiki is being assembled. Start with the guide index and help the community document reliable information as the game evolves.</p><a class="button button-primary" href="pages/guides/index.html" data-i18n="browseGuides">Browse guides <span>↗</span></a></div><div class="feature-visual"><div class="guide-card"><div class="guide-card-top"><span>FIELD GUIDE</span><span>№ 001</span></div><div class="guide-symbol">✳</div><div class="guide-card-bottom"><b>ELEONS</b><span>KNOWLEDGE / EXPLORATION / COMMUNITY</span></div></div></div></section>
+    <section class="section updates-section" id="updates"><div class="section-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="latest">LATEST FROM THE WIKI</span></div><h2 data-i18n="updatesTitle">Recently updated</h2><p data-i18n="updatesText">New pages and verified changes will appear here.</p></div></div><div class="empty-state"><span class="empty-icon">✳</span><div><b data-i18n="emptyTitle">The archive is just getting started</b><p data-i18n="emptyText">No verified articles have been published yet. We are setting up the structure before adding game-specific information.</p></div></div></section>
+    <section class="contribute-section" id="contribute"><div><div class="eyebrow"><span class="eyebrow-line"></span><span data-i18n="community">BUILT BY THE COMMUNITY</span></div><h2 data-i18n="contributeTitle">Have knowledge to share?</h2><p data-i18n="contributeText">Help make this the most useful Eleons reference. Suggest corrections, share sources or contribute an article.</p></div><a class="button button-outline" href="https://github.com/Aps-revise/eleons-wiki/issues" target="_blank" rel="noreferrer" data-i18n="suggestEdit">Suggest an edit ↗</a></section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#"><span class="brand-mark">E</span><span>ELEONS<span class="brand-light">WIKI</span><small>THE COMMUNITY ENCYCLOPEDIA</small></span></a><span data-i18n="footerNote">An independent fan-made project. Not affiliated with the game developers.</span><span>© <span id="year"></span> Eleons Wiki</span></footer>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
